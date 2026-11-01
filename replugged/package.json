@@ -1,0 +1,16 @@
+{
+  "name": "kaomoji-replugged",
+  "private": true,
+  "version": "2.0.0",
+  "scripts": {
+    "build": "replugged build plugin",
+    "watch": "replugged build plugin --watch",
+    "bundle": "replugged bundle plugin"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "discord-types": "^1.3.3",
+    "replugged": "^4.11.0",
+    "typescript": "~5.9.3"
+  }
+}

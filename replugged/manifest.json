@@ -1,0 +1,18 @@
+{
+  "id": "dev.davidcralph.Kaomoji",
+  "name": "Kaomoji",
+  "description": "Append kaomoji to your messages with /kaomoji",
+  "author": {
+    "name": "davidcralph",
+    "github": "davidcralph"
+  },
+  "version": "2.0.0",
+  "updater": {
+    "type": "github",
+    "id": "davidcralph/kaomoji"
+  },
+  "license": "MIT",
+  "type": "replugged-plugin",
+  "renderer": "src/index.ts",
+  "source": "https://github.com/davidcralph/kaomoji"
+}
